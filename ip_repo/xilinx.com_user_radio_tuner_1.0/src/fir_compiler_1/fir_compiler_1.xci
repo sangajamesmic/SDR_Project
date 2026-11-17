@@ -2,9 +2,10 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "fir_compiler_1",
+    "cell_name": "full_radio_v1_0_S00_AXI_inst/fir1",
     "component_reference": "xilinx.com:ip:fir_compiler:7.2",
     "ip_revision": "26",
-    "gen_directory": "c:/users/sanga/documents/github/radio_periph_lab/ip_repo/radio_tuner_1/tmp_edit_project.gen/sources_1/ip/fir_compiler_1",
+    "gen_directory": "c:/users/sanga/documents/github/sdr_project/vivado/radio_periph_lab.tmp/radio_tuner_v1_0_project/radio_tuner_v1_0_project.gen/sources_1/ip/fir_compiler_1",
     "parameters": {
       "component_parameters": {
         "Component_Name": [ { "value": "fir_compiler_1", "resolve_type": "user", "usage": "all" } ],
@@ -181,7 +182,7 @@
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
         "IPREVISION": [ { "value": "26" } ],
         "MANAGED": [ { "value": "TRUE" } ],
-        "OUTPUTDIR": [ { "value": "c:/users/sanga/documents/github/radio_periph_lab/ip_repo/radio_tuner_1/tmp_edit_project.gen/sources_1/ip/fir_compiler_1" } ],
+        "OUTPUTDIR": [ { "value": "c:/users/sanga/documents/github/sdr_project/vivado/radio_periph_lab.tmp/radio_tuner_v1_0_project/radio_tuner_v1_0_project.gen/sources_1/ip/fir_compiler_1" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
         "SWVERSION": [ { "value": "2025.2" } ],
@@ -349,5 +350,5 @@
       }
     }
   },
-  "checksum": "aed0044c"
+  "checksum": "15452c4e"
 }
