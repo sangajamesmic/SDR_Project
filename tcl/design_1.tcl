@@ -136,7 +136,7 @@ xilinx.com:ip:system_ila:1.1\
 xilinx.com:ip:xpm_cdc_gen:1.0\
 xilinx.com:ip:axi_fifo_mm_s:4.3\
 xilinx.com:ip:xlconstant:1.1\
-xilinx.com:user:radio_tuner:1.1\
+xilinx.com:user:radio_tuner:1.2\
 "
 
    set list_ips_missing ""
@@ -615,7 +615,7 @@ proc create_root_design { parentCell } {
   set xlconstant_0 [ create_bd_cell -type ip -vlnv xilinx.com:ip:xlconstant:1.1 xlconstant_0 ]
 
   # Create instance: radio_tuner_1, and set properties
-  set radio_tuner_1 [ create_bd_cell -type ip -vlnv xilinx.com:user:radio_tuner:1.1 radio_tuner_1 ]
+  set radio_tuner_1 [ create_bd_cell -type ip -vlnv xilinx.com:user:radio_tuner:1.2 radio_tuner_1 ]
 
   # Create interface connections
   connect_bd_intf_net -intf_net processing_system7_0_DDR [get_bd_intf_ports DDR] [get_bd_intf_pins processing_system7_0/DDR]

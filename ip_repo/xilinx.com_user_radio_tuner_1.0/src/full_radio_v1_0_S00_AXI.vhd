@@ -512,7 +512,7 @@ PORT MAP (
     m_axis_data_tdata => fir1_data_out
 );
 
-m_axis_tvalid <= fir1_valid_out;
+m_axis_tvalid <= '0' when slv_reg2(1) = '1' else fir1_valid_out;
 m_axis_tdata <= fir1_data_out(39 downto 24) & fir1_data_out(15 downto 0);
 	-- User logic ends
 
