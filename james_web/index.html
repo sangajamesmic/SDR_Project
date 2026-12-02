@@ -14,6 +14,11 @@
         <label for="streaming"> Enable UDP Streaming</label><br> 
         <input type = "submit" value = "Submit" />
         </form>
+    <H2>Destination IP</H2>
+    <form action = "/cgi-bin/set_ip.sh" method = "post">
+        IP address for UDP Streamer and Milestone: <input type = "text" name = "ip" placeholder = "192.168.0.178">
+        <input type = "submit" value = "Set IP" />
+        </form>
     <H2>Milestones / Demonstrations</H2>
     <a href="./cgi-bin/test_radio">Run Lab 10 test_radio</a><br>
     <a href="./cgi-bin/udpsender.sh">Run Milestone</a>  
