@@ -1,3 +1,3 @@
 # SDR_Project
 Repo for final SoC project.
-Milestones 1 & 2 completed.
+User can access a webpage that allows configuration and control of the Zybo board via Ethernet.
